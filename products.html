@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Products | Shiv Shakri Stationery</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="navbar">
+    <div class="logo">✏️ Shiv Shakri Stationery</div>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="products.html" class="active">Products</a>
+      <a href="cart.html">🛒 Cart (<span id="cart-count">0</span>)</a>
+    </nav>
+  </header>
+
+  <section class="product-section">
+    <h2>Our Products</h2>
+    <div class="product-grid">
+
+      <div class="product-card">
+        <img src="https://via.placeholder.com/200" alt="Notebook" />
+        <h3>Notebook</h3>
+        <p>₹60</p>
+        <button onclick="addToCart('Notebook', 60)">Add to Cart</button>
+      </div>
+
+      <div class="product-card">
+        <img src="https://via.placeholder.com/200" alt="Pen Set" />
+        <h3>Pen Set</h3>
+        <p>₹120</p>
+        <button onclick="addToCart('Pen Set', 120)">Add to Cart</button>
+      </div>
+
+      <div class="product-card">
+        <img src="https://via.placeholder.com/200" alt="Sketchbook" />
+        <h3>Sketchbook</h3>
+        <p>₹150</p>
+        <button onclick="addToCart('Sketchbook', 150)">Add to Cart</button>
+      </div>
+
+      <div class="product-card">
+        <img src="https://via.placeholder.com/200" alt="Marker" />
+        <h3>Highlighter Set</h3>
+        <p>₹90</p>
+        <button onclick="addToCart('Highlighter Set', 90)">Add to Cart</button>
+      </div>
+
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 Shiv Shakri Stationery</p>
+  </footer>
+</body>
+</html>

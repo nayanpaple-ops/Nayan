@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Checkout | Shiv Shakri Stationery</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="navbar">
+    <div class="logo">✏️ Shiv Shakri Stationery</div>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="cart.html">Cart</a>
+    </nav>
+  </header>
+
+  <section class="checkout-section">
+    <h2>Checkout</h2>
+    <div id="checkout-summary"></div>
+
+    <h3>Enter Delivery Details</h3>
+    <form id="checkout-form">
+      <input type="text" placeholder="Full Name" required />
+      <input type="text" placeholder="Full Address" required />
+      <input type="text" placeholder="City" required />
+      <input type="text" placeholder="Pincode" required />
+      <input type="tel" placeholder="Phone Number" required />
+
+      <h3>Payment Method</h3>
+      <select required>
+        <option value="">--Select Payment Option--</option>
+        <option>Cash on Delivery</option>
+        <option>UPI</option>
+        <option>Credit/Debit Card</option>
+      </select>
+
+      <button type="submit">Confirm Order</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>© 2025 Shiv Shakri Stationery</p>
+  </footer>
+</body>
+</html>
